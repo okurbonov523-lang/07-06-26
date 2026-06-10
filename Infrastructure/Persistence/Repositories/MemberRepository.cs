@@ -46,4 +46,9 @@ public class MemberRepository : IMemberRepository
     {
         return await _context.Members.CountAsync();
     }
+
+    public async Task<Member?> GetByEmailAsync(string email)
+    {
+        return await _context.Members.SingleOrDefaultAsync(m=>m.Email == email);
+    }
 }

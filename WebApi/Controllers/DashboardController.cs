@@ -1,8 +1,9 @@
 ﻿using Application.Interfaces.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace WebApi.Controllers;
-
+[Authorize]
 [ApiController]
 [Route("api/dashboard")]
 public class DashboardController : BaseController

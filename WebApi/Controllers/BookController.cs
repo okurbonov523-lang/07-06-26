@@ -1,10 +1,11 @@
 ﻿using Application.DTOs.BookDTOs;
 using Application.Interfaces.Services;
 using Application.Results;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace WebApi.Controllers;
-
+[Authorize]
 [ApiController]
 [Route("api/books")]
 public class BookController : BaseController

@@ -15,4 +15,5 @@ public interface IMemberRepository
     Task DeleteAsync(Member member);
     
     Task<int> GetTotalCountAsync();
+    Task<Member?> GetByEmailAsync(string email);
 }

@@ -1,8 +1,9 @@
 ﻿using Application.Results;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace WebApi.Controllers;
-
+[Authorize]
 [ApiController]
 public abstract class BaseController : ControllerBase
 {

@@ -1,9 +1,10 @@
 ﻿using Application.DTOs.MemberDTOs;
 using Application.Interfaces.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace WebApi.Controllers;
-
+[Authorize]
 [ApiController]
 [Route("api/members")]
 public class MemberController : BaseController
